@@ -1,3 +1,6 @@
+## 🚀 Screenshot
+![App Screenshot](./screenshots/DEMO_Screenshot.jpg)
+
 ## Getting Started
 
 Follow these steps to start the app:
@@ -29,3 +32,9 @@ This will start the app. Open the link shown in the terminal (usually http://loc
 
 ---
 If you have any issues, make sure Node.js and npm are installed on your computer.
+
+
+## 👨‍💻 Author
+
+**Sourav Pusti**
+Fullstack Developer | React + Node.js + AI Integrations
