@@ -1,7 +1,7 @@
 import axios from "axios";
 
 export const api = axios.create({
-  baseURL: "http://localhost:5000/api/v1",
+  baseURL: import.meta.env.VITE_BACKEND_API_URL,
   withCredentials: true,
 });
 
@@ -10,6 +10,10 @@ export const api = axios.create({
 api.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem("token");
+    const apiKey = import.meta.env.VITE_BACKEND_KEY;
+    if (apiKey) {
+      config.headers["x-api-key"] = apiKey;
+    }
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
