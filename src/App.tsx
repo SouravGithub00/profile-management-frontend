@@ -1,11 +1,15 @@
-import { Button } from "@/components/ui/button"
+import { BrowserRouter } from "react-router-dom";
+import AppRoutes from "./routes/Approutes";
+import { AuthProvider } from "./contexts/AuthContext";
 
 function App() {
-  return (
-    <div className="flex min-h-svh flex-col items-center justify-center">
-      <Button>Click me</Button>
-    </div>
-  )
+  return(
+    <BrowserRouter>
+      <AuthProvider>
+        <AppRoutes />
+      </AuthProvider>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
