@@ -31,7 +31,7 @@ npm run dev
 This will start the app. Open the link shown in the terminal (usually http://localhost:5173) in your browser.
 
 ---
-If you have any issues, make sure Node.js and npm are installed on your computer.
+If you have any issues, make sure Node.js and npm are installed on your computer. Please ignore `tsconfig.app.json` file error if any.
 
 
 ## 👨‍💻 Author
